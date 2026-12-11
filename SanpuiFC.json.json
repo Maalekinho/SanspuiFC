@@ -1,0 +1,43 @@
+{
+  "PlayerData": [
+    {
+      "Name": "Ethan Lepage"
+    },
+    {
+      "Name": "Mohamed Traore"
+    },
+    {
+      "Name": "Noam Echard"
+    },
+    {
+      "Name": "Dylan Fene"
+    },
+    {
+      "Name": "Enzo Tunda"
+    },
+    {
+      "Name": "Jude Emoucle"
+    },
+    {
+      "Name": "Rayane Ouali"
+    },
+    {
+      "Name": "Demso Nahi"
+    },
+    {
+      "Name": "Jered Ainsi"
+    },
+    {
+      "Name": "Malek Benchaib"
+    },
+    {
+      "Name": "Warren Koulaninga"
+    }
+  ],
+  "ClubData": [
+    {
+      "Name": "Sanspui FC",
+      "ShortName": "SAN"
+    }
+  ]
+}
